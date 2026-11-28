@@ -96,10 +96,21 @@ La ejecución de noviembre de 2026 permitió recuperar el mapa interactivo y la 
 
 El mapa muestra el origen en verde, el destino en rojo, la trayectoria en azul y los puntos seleccionados mediante círculos rojos. El mapa base corresponde a CARTO Positron y utiliza datos de OpenStreetMap.
 
-<!-- Para incorporar evidencias, utilizar capturas con ubicaciones públicas verificadas y atribución visible. Guardar los archivos en images/ y habilitar estas líneas:
-![Mapa interactivo del simulador](images/mapa-resultado.png)
-![Tabla de distancias y tiempos](images/tabla-resultados.png)
--->
+### Visualización cartográfica del recorrido
+
+El siguiente mapa muestra la trayectoria calculada entre
+los puntos de origen y destino, incluyendo los puntos
+intermedios del recorrido.
+
+![Mapa del recorrido](images/mapa-resultado.png)
+
+### Tabla de distancias y tiempos intermedios
+
+La siguiente tabla presenta las coordenadas, distancias
+acumuladas y tiempos estimados obtenidos durante la
+ejecución del programa.
+
+![Tabla de resultados](images/tabla-resultados.png)
 
 ## Modelo matemático y limitaciones
 
